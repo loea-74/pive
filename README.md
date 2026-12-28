@@ -4,6 +4,15 @@ Panel de ayuda para Star Citizen, gratis y hecho por un fan. Se ve encima del ju
 
 **No es oficial.** No está afiliado, respaldado ni patrocinado por Cloud Imperium Games ni Roberts Space Industries, y ellos no dan soporte sobre este programa.
 
+## Qué puedes hacer
+
+- Ver tu nave y tu piloto en vivo, con avisos de misiles, escudos y combustible.
+- Guiarte con el mapa y una brújula que se ve sobre el juego.
+- Buscar rutas de comercio, minería, salvamento, tiendas y planos.
+- Comparar naves y ver qué contratos pagan más por hora.
+- Hablarle: abre pantallas, contesta datos y manda una orden a la nave cuando se lo pides. Viene apagado.
+- Recibir un recordatorio de ping. El ping lo mandas tú. Viene apagado.
+
 ## Descargar
 
 1. Baja el archivo `PIVE-beta-….zip` de la [última versión](https://github.com/loea-74/pive/releases/latest).
@@ -16,17 +25,23 @@ Windows puede avisar que no conoce al autor, porque el programa no está firmado
 
 ## Qué no hace
 
-- No juega por ti: cada botón manda una sola orden, y solo cuando lo pulsas.
+- No juega por ti: cada botón o frase manda una sola orden, y solo cuando tú la pides.
 - No cambia archivos del juego ni pide permisos de administrador.
 - Nunca pide tu contraseña de RSI.
 
 ## Tus datos
 
-La telemetría se queda en tu PC. P.I.V.E. no tiene servidor. Por Internet solo pide datos públicos a UEX, Star Citizen Wiki, GitHub (para saber si hay una versión nueva) y dos páginas de horarios del hangar ejecutivo. El detalle está en `LEEME.txt`, dentro del zip.
+La telemetría se queda en tu PC, con una excepción: las voces naturales. P.I.V.E. no tiene servidor.
+
+**Voces naturales.** De fábrica habla una voz de Windows, sin Internet. Si eliges una voz natural (Ava, Dalia o Jorge), cada frase que dice P.I.V.E. se manda a Microsoft para crear el audio. Puede incluir datos de tu partida, como el lugar, el combustible o el saldo.
+
+**Micrófono.** Las órdenes por voz vienen apagadas. Si las enciendes, el micrófono queda abierto mientras la consola exista. Windows reconoce las frases en tu PC, y P.I.V.E. no graba ni guarda el audio.
+
+Aparte de eso, por Internet solo pide datos públicos a UEX, Star Citizen Wiki, GitHub (para saber si hay una versión nueva) y dos páginas de horarios del hangar ejecutivo. El detalle está en `LEEME.txt`, dentro del zip.
 
 ## Límites
 
-Es una beta. Los precios y yacimientos son de la comunidad y pueden estar atrasados. Las posiciones cerca de los planetas son aproximadas.
+Es una beta. Casi todo lo nuevo de la 0.4.10 se probó con un simulador, todavía no dentro del juego. Los precios y yacimientos son de la comunidad y pueden estar atrasados. Las posiciones cerca de los planetas son aproximadas.
 
 ## Ayuda y privacidad
 
