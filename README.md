@@ -6,8 +6,9 @@ Panel de ayuda para Star Citizen, gratis y hecho por un fan. Se ve encima del ju
 
 ## Qué puedes hacer
 
-- Ver tu nave y tu piloto en vivo, con avisos de misiles, escudos y combustible.
-- Guiarte con el mapa y una brújula que se ve sobre el juego.
+- Ver tu nave y tu piloto en vivo, con avisos de misiles, escudos, combustible y heridas.
+- Seguir el salto cuántico y el aterrizaje sin cambiar de pantalla.
+- Guiarte con el mapa y una brújula que se ve sobre el juego, y marcar lugares peligrosos.
 - Buscar rutas de comercio, minería, salvamento, tiendas y planos.
 - Comparar naves y ver qué contratos pagan más por hora.
 - Hablarle: abre pantallas, contesta datos y manda una orden a la nave cuando se lo pides. Viene apagado.
@@ -41,7 +42,7 @@ Aparte de eso, por Internet solo pide datos públicos a UEX, Star Citizen Wiki, 
 
 ## Límites
 
-Es una beta. Casi todo lo nuevo de la 0.4.10 se probó con un simulador, todavía no dentro del juego. Los precios y yacimientos son de la comunidad y pueden estar atrasados. Las posiciones cerca de los planetas son aproximadas.
+Es una beta. Lo nuevo de la 0.4.10 y la 0.4.11 se probó casi todo con un simulador, todavía no dentro del juego. Los precios y yacimientos son de la comunidad y pueden estar atrasados. Las posiciones cerca de los planetas son aproximadas, y el relieve del mapa es dibujo propio, no el terreno real.
 
 ## Ayuda y privacidad
 
