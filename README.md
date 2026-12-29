@@ -26,8 +26,8 @@ Windows puede avisar que no conoce al autor, porque el programa no está firmado
 
 ## Aprende a usarlo
 
-- [Instructivo en PDF](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.pdf): 14 páginas con imágenes y pasos cortos.
-- [Video instructivo](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.mp4): 13 minutos, con [subtítulos](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.srt). Se descarga para verlo en tu PC.
+- [Instructivo en PDF](https://github.com/loea-74/pive/releases/download/v0.4.12/PIVE-instructivo.pdf): 14 páginas con imágenes y pasos cortos.
+- [Video instructivo](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.mp4): 13 minutos, con [subtítulos](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.srt). Se descarga para verlo en tu PC. Se grabó con la 0.4.11, así que no salen los botones nuevos de brújula y opacidad.
 - [Guía rápida](GUIA.md): para leerla aquí mismo.
 
 Las imágenes y el video usan datos inventados de demostración.
@@ -50,7 +50,7 @@ Aparte de eso, por Internet solo pide datos públicos a UEX, Star Citizen Wiki, 
 
 ## Límites
 
-Es una beta. Lo nuevo de la 0.4.10 y la 0.4.11 se probó casi todo con un simulador, todavía no dentro del juego. Los precios y yacimientos son de la comunidad y pueden estar atrasados. Las posiciones cerca de los planetas son aproximadas, y el relieve del mapa es dibujo propio, no el terreno real.
+Es una beta. Lo nuevo desde la 0.4.10 se probó casi todo con un simulador, todavía no dentro del juego. Los precios y yacimientos son de la comunidad y pueden estar atrasados. Las posiciones cerca de los planetas son aproximadas, y el relieve del mapa es dibujo propio, no el terreno real.
 
 ## Ayuda y privacidad
 

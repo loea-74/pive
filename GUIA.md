@@ -2,7 +2,7 @@
 
 P.I.V.E. es gratis, lo hizo un fan y está en beta. No es oficial ni está afiliado a Cloud Imperium Games.
 
-Con imágenes y pasos cortos: [instructivo en PDF](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.pdf), 14 páginas.
+Con imágenes y pasos cortos: [instructivo en PDF](https://github.com/loea-74/pive/releases/download/v0.4.12/PIVE-instructivo.pdf), 14 páginas.
 
 Si prefieres verlo, está el [video instructivo](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.mp4) con sus [subtítulos](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.srt).
 
@@ -52,7 +52,8 @@ Con la lupa, o **Ctrl+K**, encuentras cualquier cosa.
 
 ## 5. Cosas útiles
 
-- **Brújula:** elige un marcador en el Mapa y toca **Guíame**. Se ve sobre el juego.
+- **Brújula:** elige un marcador en el Mapa y toca **Guíame**. Se ve sobre el juego. Para verla siempre, toca el botón de brújula en la barra: marca también tus marcadores del planeta y tu contrato, si su texto nombra un lugar del mapa. Con el juego cerrado crea un marcador de prueba.
+- **Opacidad:** con el círculo mitad claro de la barra aclaras u oscureces la consola.
 - **Voz:** enciende el micrófono, di «Jarvis» y una orden, todo seguido: «Jarvis, abre el mapa». La lista está en Configuración › Glosario de voz.
 - **Varios monitores:** en el controlador, toca **Pantallas** y elige qué ver en cada uno.
 - **Actualizar:** en el controlador, toca **Buscar versión**. Nunca se actualiza sin que tú lo pidas.
