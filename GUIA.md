@@ -2,7 +2,7 @@
 
 P.I.V.E. es gratis, lo hizo un fan y está en beta. No es oficial ni está afiliado a Cloud Imperium Games.
 
-Con imágenes y pasos cortos: [instructivo en PDF](https://github.com/loea-74/pive/releases/download/v0.4.13/PIVE-instructivo.pdf), 14 páginas.
+Con imágenes y pasos cortos: [instructivo en PDF](PIVE-instructivo.pdf), 14 páginas. También lo puedes [descargar](https://github.com/loea-74/pive/releases/download/v0.4.13/PIVE-instructivo.pdf).
 
 Si prefieres verlo, está el [video instructivo](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.mp4) con sus [subtítulos](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.srt).
 
@@ -10,7 +10,9 @@ Si prefieres verlo, está el [video instructivo](https://github.com/loea-74/pive
 
 1. Baja el zip de la [última versión](https://github.com/loea-74/pive/releases/latest).
 2. Descomprime **toda** la carpeta, por ejemplo en Documentos.
-3. Abre `LOEA-Orbital-Beta.exe`.
+3. Abre `LOEA-Orbital-Beta.exe`. Sale esta ventana, el controlador. Toca **Abrir overlay**.
+
+<img src="imagenes/ctl.jpg" width="420" alt="Controlador de P.I.V.E.">
 
 Necesitas Windows 10 u 11 con Microsoft Edge. Para ver los datos de tu nave también hace falta [Node.js](https://nodejs.org), que es gratis. Pon el juego en ventana sin bordes para ver P.I.V.E. encima.
 
@@ -52,6 +54,8 @@ Si también quieres mandar órdenes a la nave desde P.I.V.E., pon **Acciones de 
 | Contratos | Cuánto pagan y qué reputación dan |
 | Sesión | Tiempo jugado, ganancias y temporizadores |
 
+![Las cuatro pantallas de Cabina](imagenes/cabina.jpg)
+
 Con la lupa, o **Ctrl+K**, encuentras cualquier cosa.
 
 ## 5. Cosas útiles
@@ -61,6 +65,8 @@ Con la lupa, o **Ctrl+K**, encuentras cualquier cosa.
 - **Voz:** enciende el micrófono, di «Jarvis» y una orden, todo seguido: «Jarvis, abre el mapa». La lista está en Configuración › Glosario de voz.
 - **Varios monitores:** en el controlador, toca **Pantallas** y elige qué ver en cada uno.
 - **Actualizar:** en el controlador, toca **Buscar versión**. Nunca se actualiza sin que tú lo pidas.
+
+![Brújula con un marcador de ejemplo](imagenes/brujula.jpg)
 
 ## Si algo falla
 

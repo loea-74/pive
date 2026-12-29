@@ -4,6 +4,8 @@ Panel de ayuda para Star Citizen, gratis y hecho por un fan. Se ve encima del ju
 
 **No es oficial.** No está afiliado, respaldado ni patrocinado por Cloud Imperium Games ni Roberts Space Industries, y ellos no dan soporte sobre este programa.
 
+![Salto cuántico en la pantalla de Vuelo](imagenes/salto.jpg)
+
 ## Qué puedes hacer
 
 - Ver tu nave y tu piloto en vivo, con avisos de misiles, escudos, combustible y heridas.
@@ -13,6 +15,20 @@ Panel de ayuda para Star Citizen, gratis y hecho por un fan. Se ve encima del ju
 - Comparar naves y ver qué contratos pagan más por hora.
 - Hablarle: abre pantallas, contesta datos y manda una orden a la nave cuando se lo pides. Viene apagado.
 - Recibir un recordatorio de ping. El ping lo mandas tú. Viene apagado.
+
+## Así se ve
+
+| **A pie** | **Cabina** |
+| --- | --- |
+| ![Pantalla del piloto a pie](imagenes/pie.jpg) | ![Las cuatro pantallas de Cabina](imagenes/cabina.jpg) |
+| **Mapa** | **Brújula sobre el juego** |
+| ![Mapa con el planeta Hurston](imagenes/mapa.jpg) | ![Brújula con un marcador de ejemplo](imagenes/brujula.jpg) |
+| **Comercio** | **Minería** |
+| ![Rutas de comercio](imagenes/comercio.jpg) | ![Escáner de minería](imagenes/mineria.jpg) |
+| **Componentes** | **Controles** |
+| ![Componentes de una nave](imagenes/componentes.jpg) | ![Botones para el juego](imagenes/controles.jpg) |
+
+Son pantallas de la app con datos inventados de demostración.
 
 ## Descargar
 
@@ -26,7 +42,7 @@ Windows puede avisar que no conoce al autor, porque el programa no está firmado
 
 ## Aprende a usarlo
 
-- [Instructivo en PDF](https://github.com/loea-74/pive/releases/download/v0.4.13/PIVE-instructivo.pdf): 14 páginas con imágenes y pasos cortos.
+- [Instructivo en PDF](PIVE-instructivo.pdf): 14 páginas con imágenes y pasos cortos. Se lee aquí mismo, o lo puedes [descargar](https://github.com/loea-74/pive/releases/download/v0.4.13/PIVE-instructivo.pdf).
 - [Video instructivo](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.mp4): 13 minutos, con [subtítulos](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.srt). Se descarga para verlo en tu PC. Se grabó con la 0.4.11, así que no salen los botones nuevos de brújula y opacidad.
 - [Guía rápida](GUIA.md): para leerla aquí mismo.
 
