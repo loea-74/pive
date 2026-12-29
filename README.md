@@ -24,6 +24,14 @@ Necesitas Windows 10 u 11 con Microsoft Edge y el juego en ventana sin bordes. P
 
 Windows puede avisar que no conoce al autor, porque el programa no está firmado.
 
+## Aprende a usarlo
+
+- [Instructivo en PDF](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.pdf): 14 páginas con imágenes y pasos cortos.
+- [Video instructivo](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.mp4): 13 minutos, con [subtítulos](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.srt). Se descarga para verlo en tu PC.
+- [Guía rápida](GUIA.md): para leerla aquí mismo.
+
+Las imágenes y el video usan datos inventados de demostración.
+
 ## Qué no hace
 
 - No juega por ti: cada botón o frase manda una sola orden, y solo cuando tú la pides.
