@@ -26,7 +26,7 @@ Windows puede avisar que no conoce al autor, porque el programa no está firmado
 
 ## Aprende a usarlo
 
-- [Instructivo en PDF](https://github.com/loea-74/pive/releases/download/v0.4.12/PIVE-instructivo.pdf): 14 páginas con imágenes y pasos cortos.
+- [Instructivo en PDF](https://github.com/loea-74/pive/releases/download/v0.4.13/PIVE-instructivo.pdf): 14 páginas con imágenes y pasos cortos.
 - [Video instructivo](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.mp4): 13 minutos, con [subtítulos](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.srt). Se descarga para verlo en tu PC. Se grabó con la 0.4.11, así que no salen los botones nuevos de brújula y opacidad.
 - [Guía rápida](GUIA.md): para leerla aquí mismo.
 

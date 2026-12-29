@@ -2,7 +2,7 @@
 
 P.I.V.E. es gratis, lo hizo un fan y está en beta. No es oficial ni está afiliado a Cloud Imperium Games.
 
-Con imágenes y pasos cortos: [instructivo en PDF](https://github.com/loea-74/pive/releases/download/v0.4.12/PIVE-instructivo.pdf), 14 páginas.
+Con imágenes y pasos cortos: [instructivo en PDF](https://github.com/loea-74/pive/releases/download/v0.4.13/PIVE-instructivo.pdf), 14 páginas.
 
 Si prefieres verlo, está el [video instructivo](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.mp4) con sus [subtítulos](https://github.com/loea-74/pive/releases/download/v0.4.11/PIVE-instructivo.srt).
 
@@ -24,14 +24,18 @@ En el primer botón del menú, toca **Recorrer todo sin el juego**. Son 20 pasos
 
 Se hace una sola vez:
 
-1. En el juego abre **Options** y busca la sección **Comms**.
-2. Pon **Game Telemetry** en **Yes**.
-3. Toca **Game Telemetry Passphrase**: el juego copia tu frase de paso.
-4. Pégala en el controlador de P.I.V.E. y toca **Conectar telemetría**.
+1. En el juego abre el menú de opciones, entra a **Comunicaciones, FOIP, VR y Head Tracking** y baja hasta el final.
+2. Pon **Telemetría del juego** en **Sí**.
+3. Toca el botón de **Telemetría del juego: clave de acceso**: el juego la copia.
+4. Pégala en el controlador de P.I.V.E., donde se llama frase de paso, y toca **Conectar telemetría**.
 
-La frase se guarda cifrada en tu PC. No la compartas con nadie.
+![Opciones de telemetría en el juego](imagenes/telemetria.jpg)
 
-Si también quieres mandar órdenes a la nave desde P.I.V.E., pon **Game Telemetry Actions** en **Yes**. Las órdenes vienen apagadas también en P.I.V.E., y cada clic o frase manda una sola.
+Si tu juego está en inglés, la pestaña es **Comms, FOIP, VR & Head Tracking** y las opciones son **Game Telemetry**, **Game Telemetry Actions** y **Game Telemetry Passphrase**.
+
+La clave se guarda cifrada en tu PC. No la compartas con nadie. Si tocas **Regenerar**, tienes que pegar la nueva.
+
+Si también quieres mandar órdenes a la nave desde P.I.V.E., pon **Acciones de telemetría del juego** en **Sí**. Las órdenes vienen apagadas también en P.I.V.E., y cada clic o frase manda una sola.
 
 ## 4. Qué hay en cada pantalla
 
